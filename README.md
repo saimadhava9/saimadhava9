@@ -6,7 +6,7 @@ I'm pursuing an M.S. in Computer Engineering at Colorado State University, where
 
 I'm looking for **full-time RTL design, design verification, and FPGA engineering roles**. I'm based in Fort Collins, Colorado, and open to relocation anywhere in the U.S.
 
-[LinkedIn](https://www.linkedin.com/in/srisaimadhava/) · [Email](mailto:srisaimadhava@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/srisaimadhava/) 
 
 ## Featured project · 1×3 packet router
 
