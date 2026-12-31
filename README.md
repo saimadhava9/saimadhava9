@@ -1,6 +1,6 @@
 # Hi, I'm Sri Sai Madhava Yadugani
 
-I design digital hardware in Verilog, build self-checking testbenches in SystemVerilog, and validate designs on FPGAs. My projects range from routing packets through three FIFOs to studying how SRAM cells behave as the supply voltage drops.
+I design digital hardware in System Verilog, build self-checking testbenches in SystemVerilog, and validate designs on FPGAs. My projects range from routing packets through three FIFOs to studying how SRAM cells behave as the supply voltage drops.
 
 I'm pursuing an M.S. in Computer Engineering at Colorado State University, where I help students debug circuits in the digital logic lab. Before graduate school, I spent over two years at Cognizant developing and debugging software for Thermo Fisher Scientific.
 
